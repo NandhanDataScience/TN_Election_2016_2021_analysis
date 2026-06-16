@@ -1,101 +1,182 @@
-Tamil Nadu Assembly Election Analysis Dashboard
-(2016 vs 2021)
-Project Overview
-This Power BI dashboard provides a comparative analysis of the Tamil Nadu Legislative Assembly Elections
-conducted in 2016 and 2021. The project aims to identify voting trends, seat swings, party performance,
-constituency-level changes, and margin variations between the two election years.
-The dashboard enables users to explore election outcomes interactively and gain insights into political
-shifts across constituencies.
-Objectives
-Compare election results between 2016 and 2021.
-Analyze seat gains and losses by political parties.
-Identify constituencies where winning parties changed.
-Study margin swings between elections.
-Visualize vote share distribution and party dominance.
-Support data-driven political analysis.
-Dataset Information
-The project uses election result datasets containing:
-Constituency Number
-Constituency Name
-Candidate Name
-Political Party
-Total Votes
-Vote Percentage
-Winning Position
-Election Year
-Additional transformed datasets include:
-Full_Combined_Data
-Combined election results from both years.
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-1
-Seat_Swings
-Tracks seat changes between 2016 and 2021.
-Changed_Winners
-Identifies constituencies where the winning candidate or party changed.
-Margin_Swings
-Compares victory margins across election years.
-Party_Wins
-Stores winning candidate information.
-Seats_By_Both_2016&2021
-Shows parties that secured seats in both elections.
-Dashboard Features
-Page 1: Election Overview
-Party-wise Seat Distribution
-Vote Share Analysis
-Election Year Filtering
-Interactive Slicers
-Quick Navigation Buttons
-Page 2: Comparative Analysis
-Seat Swing Analysis
-Margin Swing Analysis
-Changed Winner Identification
-Party Performance Comparison
-Detailed Constituency-Level Insights
-Technologies Used
-Power BI Desktop
-Power Query
-DAX
-Data Modeling
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-2
-Interactive Visualizations
-Key Insights
-Party performance can be compared across election years.
-Constituencies with changing political preferences are highlighted.
-Margin swings reveal highly competitive constituencies.
-Vote share trends provide a deeper understanding of voter behavior.
-Future Enhancements
-Add district-level drill-down analysis.
-Include voter turnout statistics.
-Integrate geospatial election maps.
-Add predictive election analytics using Machine Learning.
-Author
-Nandhan
+# 🗳️ Tamil Nadu Assembly Election Analysis Dashboard (2016 vs 2021)
+
+
+## 📌 Project Overview
+
+This Power BI project provides a comparative analysis of the **Tamil Nadu Legislative Assembly Elections 2016 and 2021**. The dashboard helps users explore election trends, party performance, seat swings, constituency-level changes, and margin variations through interactive visualizations.
+
+The goal of this project is to transform raw election data into meaningful insights that support political analysis and data-driven decision-making.
+
+---
+
+## 🎯 Objectives
+
+- Compare election results between 2016 and 2021.
+- Analyze party-wise seat performance.
+- Identify constituencies where winning parties changed.
+- Study seat swing trends.
+- Analyze victory margin changes.
+- Provide interactive visual insights using Power BI.
+
+---
+
+## 📊 Dataset Information
+
+The dashboard is built using Tamil Nadu Assembly Election datasets containing:
+
+- Constituency Number
+- Constituency Name
+- Candidate Name
+- Political Party
+- Total Votes
+- Vote Percentage
+- Election Year
+- Winning Position
+
+### Data Tables Used
+
+| Table Name | Description |
+|------------|-------------|
+| Full_Combined_Data | Combined election data from 2016 and 2021 |
+| Seat_Swings | Tracks seat gains and losses |
+| Changed_Winners | Constituencies with different winners |
+| Margin_Swings | Comparison of victory margins |
+| Party_Wins | Winning candidate and party information |
+| Seats_By_Both_2016&2021 | Parties winning seats in both elections |
+
+---
+
+## 🛠️ Technologies Used
+
+- **Power BI Desktop**
+- **Power Query**
+- **DAX (Data Analysis Expressions)**
+- **Data Modeling**
+- **Data Visualization**
+
+---
+
+## 📈 Dashboard Features
+
+### Page 1: Election Overview
+
+- Party-wise Seat Distribution
+- Vote Share Analysis
+- Election Filters
+- Interactive Slicers
+- Navigation Buttons
+
+### Page 2: Comparative Analysis
+
+- Seat Swing Analysis
+- Margin Swing Analysis
+- Changed Winner Analysis
+- Constituency-Level Comparison
+- Party Performance Comparison
+
+---
+
+## 🔍 Key Insights
+
+- Comparison of party performance across election years.
+- Identification of constituencies with changing political preferences.
+- Analysis of seat gains and losses.
+- Study of victory margin variations.
+- Understanding voter behavior through vote share trends.
+
+---
+
+## ⚙️ Project Workflow
+
+### 1. Data Collection
+Election datasets from 2016 and 2021 were collected and consolidated.
+
+### 2. Data Cleaning
+Performed using Power Query:
+- Removed duplicates
+- Corrected data types
+- Standardized party names
+- Validated constituency information
+
+### 3. Data Transformation
+Created analytical tables for:
+- Seat Swings
+- Margin Swings
+- Changed Winners
+
+### 4. Data Modeling
+Established relationships between datasets for efficient analysis.
+
+### 5. Dashboard Development
+Designed interactive dashboards using:
+- Bar Charts
+- Column Charts
+- Pie Charts
+- Tables
+- Slicers
+- Navigation Buttons
+
+---
+
+## 📸 Dashboard Preview
+
+> Add screenshots of your Power BI dashboard here.
+
+### Election Overview
+![Dashboard Screenshot](images/dashboard1.png)
+
+### Comparative Analysis
+![Dashboard Screenshot](images/dashboard2.png)
+
+---
+
+## 🚀 Future Enhancements
+
+- Add district-level drill-down analysis.
+- Integrate constituency maps.
+- Include voter turnout statistics.
+- Build election prediction models using Machine Learning.
+- Support additional election years.
+
+---
+
+## ✅ Advantages
+
+- Easy-to-understand visualizations.
+- Interactive exploration of election data.
+- Faster analysis compared to manual methods.
+- Useful for researchers, students, and political analysts.
+
+---
+
+## ⚠️ Limitations
+
+- Limited to 2016 and 2021 election data.
+- Dependent on source data quality.
+- Does not include demographic factors.
+
+---
+
+## 👨‍💻 Author
+
+**Nandhan**
+
 B.Tech Information Technology
-Power BI Data Analytics Project
+
+### Connect with Me
+
+- LinkedIn: *Add Your LinkedIn Profile*
+- GitHub: *Add Your GitHub Profile*
+
+---
+
+## 📚 References
+
+1. Tamil Nadu Election Commission Data
+2. Microsoft Power BI Documentation
+3. Microsoft Learn – Power BI
+4. Official Election Result Publications
+
+---
+
+⭐ If you found this project useful, consider giving it a star!
