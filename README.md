@@ -118,18 +118,6 @@ Designed interactive dashboards using:
 
 ---
 
-## 📸 Dashboard Preview
-
-> Add screenshots of your Power BI dashboard here.
-
-### Election Overview
-![Dashboard Screenshot](images/dashboard1.png)
-
-### Comparative Analysis
-![Dashboard Screenshot](images/dashboard2.png)
-
----
-
 ## 🚀 Future Enhancements
 
 - Add district-level drill-down analysis.
