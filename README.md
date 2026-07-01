@@ -151,11 +151,6 @@ Designed interactive dashboards using:
 
 B.Tech Information Technology
 
-### Connect with Me
-
-- LinkedIn: *Add Your LinkedIn Profile*
-- GitHub: *Add Your GitHub Profile*
-
 ---
 
 ## 📚 References
